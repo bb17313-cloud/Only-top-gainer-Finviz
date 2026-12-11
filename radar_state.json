@@ -1,37 +1,6 @@
 {
-  "date": "2026-12-10",
-  "last_summary_tickers": {
-    "Pre-Market": [
-      "CNEY",
-      "AGXI",
-      "OLOX",
-      "VNDA",
-      "ICCM",
-      "LICN",
-      "FEIM",
-      "LAES",
-      "RENT",
-      "MATW",
-      "MOBX",
-      "VRA",
-      "CRE",
-      "ACIU",
-      "FRNM",
-      "WQEY",
-      "ZH",
-      "GDHG",
-      "ELAB",
-      "AMCI",
-      "NXL",
-      "WNW",
-      "XPEV",
-      "PN",
-      "ROMA",
-      "ELRY",
-      "BIOA",
-      "GLUE"
-    ]
-  },
-  "was_open": true,
+  "date": "2026-12-11",
+  "last_summary_tickers": {},
+  "was_open": false,
   "last_open_session": null
 }
